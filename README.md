@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="images/banner.png" alt="Loan Approval Predictor banner" width="100%">
-</p>
-
 <h1 align="center">💰 Loan Approval Predictor 🌳</h1>
 
 <p align="center">
