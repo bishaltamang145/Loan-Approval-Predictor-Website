@@ -128,7 +128,6 @@ This project is for **educational and portfolio purposes only** 🎓. Prediction
 
 
 ## 🙋 Author
-Bishal Tamang
 
 Built by **Bishal** 👨‍💻 as part of an end-to-end ML portfolio — from EDA to deployment.
 ⭐ Star this repo if you found it useful, and feel free to open an issue if you spot something to improve!
