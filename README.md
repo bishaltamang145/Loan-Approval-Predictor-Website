@@ -30,21 +30,7 @@ This app takes 11 applicant details 📝 and predicts the loan outcome in real t
 
 ---
 
-## 🖼️ App Preview
-
-<p align="center">
-  <img src="images/app_mockup.png" alt="App UI preview" width="100%">
-</p>
-
-> 💡 This is a UI preview illustrating the app's layout. Run it locally (see below) to interact with the real thing!
-
----
-
 ## ⚙️ How It Works
-
-<p align="center">
-  <img src="images/architecture.png" alt="Architecture diagram" width="100%">
-</p>
 
 1. 📄 Raw applicant data lives in `loan_approval_dataset.csv`
 2. 🧹 `train_and_save_model.py` cleans the data, encodes categorical fields, and trains the Decision Tree
